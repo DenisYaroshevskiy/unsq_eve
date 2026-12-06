@@ -38,6 +38,7 @@ add_benchmark(std_set_intersection std_set_intersection.cc)
 add_benchmark(std_transform std_transform.cc)
 
 add_benchmark(eve_any_of eve_any_of.cc)
+add_benchmark(eve_copy_by_mask eve_copy_by_mask.cc)
 add_benchmark(eve_copy_if_dense eve_copy_if_dense.cc)
 add_benchmark(eve_copy_if_sparse eve_copy_if_sparse.cc)
 add_benchmark(eve_find eve_find.cc)
@@ -55,3 +56,5 @@ add_benchmark(eve_set_intersection_sparse eve_set_intersection_sparse.cc)
 add_benchmark(eve_transform eve_transform.cc)
 
 add_benchmark(unsq_eve_find_unguarded unsq_eve_find_unguarded.cc)
+
+add_benchmark(scalar_copy_by_mask scalar_copy_by_mask.cc)
